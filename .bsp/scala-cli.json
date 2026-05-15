@@ -1,0 +1,20 @@
+{
+  "name": "scala-cli",
+  "argv": [
+    "C:\\Users\\Disha Jhinjhore\\AppData\\Local\\Coursier\\data\\bin\\.scala-cli.aux.exe",
+    "bsp",
+    "--json-options",
+    "D:\\New folder\\.scala-build\\ide-options-v2.json",
+    "--json-launcher-options",
+    "D:\\New folder\\.scala-build\\ide-launcher-options.json",
+    "--envs-file",
+    "D:\\New folder\\.scala-build\\ide-envs.json",
+    "D:\\New folder"
+  ],
+  "version": "1.12.0",
+  "bspVersion": "2.1.1",
+  "languages": [
+    "scala",
+    "java"
+  ]
+}
