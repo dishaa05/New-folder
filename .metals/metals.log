@@ -347,3 +347,484 @@ WARNING: Unmatched cancel notification for request id 244
 2026.05.10 15:35:18 INFO  time: code lens generation in 19m51s
 2026.05.10 15:35:18 INFO  time: code lens generation in 19m51s
 2026.05.10 15:36:10 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:31:47 INFO  tracing is disabled for protocol LSP, to enable tracing of incoming and outgoing JSON messages create an empty file at d:\New folder\.metals\lsp.trace.json or C:\Users\Disha Jhinjhore\AppData\Local\scalameta\metals\cache\lsp.trace.json
+2026.05.15 22:31:51 INFO  logging to files D:\New folder\.metals\metals.log
+2026.05.15 22:31:51 INFO  Started: Metals version 1.6.7 in folders 'D:\New folder' for client Visual Studio Code 1.118.1.
+2026.05.15 22:31:51 INFO  Memory monitor started
+2026.05.15 22:31:58 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.15 22:31:58 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:09 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:09 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:10 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:10 WARN  no build target for: D:\New folder\code.scala
+May 15, 2026 10:32:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.05.15 22:32:10 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:10 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:10 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:11 INFO  Attempting to connect to the build server...
+2026.05.15 22:32:11 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:11 INFO  Running BSP server List(C:\Users\Disha Jhinjhore\AppData\Local\Coursier\data\bin\.scala-cli.aux.exe, bsp, --json-options, D:\New folder\.scala-build\ide-options-v2.json, --json-launcher-options, D:\New folder\.scala-build\ide-launcher-options.json, --envs-file, D:\New folder\.scala-build\ide-envs.json, D:\New folder)
+May 15, 2026 10:32:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+May 15, 2026 10:32:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 9
+May 15, 2026 10:32:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+2026.05.15 22:32:11 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:11 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:12 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at D:\New folder\.metals\bsp.trace.json or C:\Users\Disha Jhinjhore\AppData\Local\scalameta\metals\cache\bsp.trace.json
+May 15, 2026 10:32:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+2026.05.15 22:32:12 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:12 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:12 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 14
+May 15, 2026 10:32:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 11
+May 15, 2026 10:32:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15
+May 15, 2026 10:32:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 17
+2026.05.15 22:32:12 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.05.15 22:32:13 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:12 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 22
+May 15, 2026 10:32:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 24
+May 15, 2026 10:32:16 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 30
+2026.05.15 22:32:16 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:16 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:16 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+2026.05.15 22:32:16 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:16 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 31
+2026.05.15 22:32:16 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 37
+2026.05.15 22:32:20 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:21 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:24 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:24 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:24 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:24 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:24 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:24 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:24 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:28 INFO  BSP server: Starting compilation server
+2026.05.15 22:32:28 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 57
+2026.05.15 22:32:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:30 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:30 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:35 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:35 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:35 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:37 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:39 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:39 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:39 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:42 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:42 WARN  no build target for: D:\New folder\code.scala
+May 15, 2026 10:32:43 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 100
+2026.05.15 22:32:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:43 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 101
+2026.05.15 22:32:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:44 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 110
+2026.05.15 22:32:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:46 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:46 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:46 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:46 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:47 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:50 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:50 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:50 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 138
+May 15, 2026 10:32:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 139
+May 15, 2026 10:32:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 140
+2026.05.15 22:32:50 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:52 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:52 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:52 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 148
+2026.05.15 22:32:52 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:52 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:52 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:52 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:52 INFO  time: Connected to build server in 41s
+2026.05.15 22:32:52 INFO  Connected to Build server: scala-cli v1.12.0
+2026.05.15 22:32:52 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "D:\New folder\.metals\.reports\bloop\2026-05-10\r_Empty build targets...._15-11-45-461.md")
+2026.05.15 22:32:52 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "D:\New folder\.metals\.reports\bloop\2026-05-10\r_Empty build targets...._15-11-45-461.md")
+2026.05.15 22:32:52 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "D:\New folder\.metals\.reports\bloop\2026-05-10\r_Empty build targets...._15-11-45-461.md")
+2026.05.15 22:32:52 INFO  Empty build targets. Expected at least one build target identifier. (full report at: "D:\New folder\.metals\.reports\bloop\2026-05-10\r_Empty build targets...._15-11-45-461.md")
+2026.05.15 22:32:52 INFO  time: Imported build in 0.32s
+2026.05.15 22:32:53 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:53 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:53 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:54 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 165
+May 15, 2026 10:32:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 167
+2026.05.15 22:32:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 161
+2026.05.15 22:32:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 170
+May 15, 2026 10:32:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 173
+2026.05.15 22:32:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 177
+2026.05.15 22:32:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 180
+2026.05.15 22:32:57 INFO  compiling new folder_d5c0a6989e (1 scala source)
+May 15, 2026 10:32:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 179
+2026.05.15 22:32:57 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:57 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:57 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:57 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:57 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:57 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:58 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:57 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:32:58 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:58 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:58 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:58 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:32:59 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:32:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 204
+2026.05.15 22:33:03 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:03 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:03 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:03 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:03 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:03 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:03 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:04 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:33:05 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 217
+May 15, 2026 10:33:05 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 213
+2026.05.15 22:33:05 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:05 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:05 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:05 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:05 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:05 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:06 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:06 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:06 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:07 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:06 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:08 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:10 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:10 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:11 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:11 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:11 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:11 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:11 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:11 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:12 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:12 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:12 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:12 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:13 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:15 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:15 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:15 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:15 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:15 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:15 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:15 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:17 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:17 INFO  compiling new folder_d5c0a6989e (1 scala source)
+2026.05.15 22:33:17 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:17 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:19 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:19 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:19 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:33:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 285
+2026.05.15 22:33:19 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:20 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:20 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:20 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:21 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:21 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:33:21 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 297
+2026.05.15 22:33:21 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:21 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:22 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:22 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:22 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:22 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:22 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:22 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:23 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:23 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:23 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:33:24 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 311
+2026.05.15 22:33:24 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:25 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.05.15 22:33:25 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:25 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:25 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:26 INFO  time: indexed workspace in 33s
+2026.05.15 22:33:26 WARN  no build target for: D:\New folder\code.scala
+May 15, 2026 10:33:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 319
+May 15, 2026 10:33:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 320
+2026.05.15 22:33:26 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:26 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:26 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:26 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:33:26 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 323
+2026.05.15 22:33:26 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:27 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:26 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:33:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 331
+May 15, 2026 10:33:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 332
+May 15, 2026 10:33:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 333
+2026.05.15 22:33:27 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.13s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.15s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.15s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.15s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.15s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.16s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.16s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.15s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.08s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.16s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.14s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.16s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.15s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.15s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.15s
+2026.05.15 22:33:27 INFO  time: code lens generation in 1.08s
+2026.05.15 22:33:28 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:28 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:27 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:28 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:28 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:30 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:30 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:30 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:30 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:30 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:33 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:33 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:33 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:34 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:34 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:34 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:34 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:35 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:35 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:36 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:33:36 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:38 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:38 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:38 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:38 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:38 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:39 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:49 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:49 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:33:55 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:34:06 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:34:06 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:34:16 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:34:16 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:34:21 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:34:21 WARN  no build target for: D:\New folder\code.scala
+May 15, 2026 10:34:23 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.15 22:34:23 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:34:23 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:34:23 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:34:25 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:34:28 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:26 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:28 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:28 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:29 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:30 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:30 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:30 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:31 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:32 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:33 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:36:33 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:34 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:33 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:33 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:34 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:33 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:35 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:35 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:34 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:35 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:35 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:35 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:36 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:36:36 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:36 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:36 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:37 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:37 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:38 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:36:38 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:38 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:38 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:38 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:38 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:40 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:40 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:36:41 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 485
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:42 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:42 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:42 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:42 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:41 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:44 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:43 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:44 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:44 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:44 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:44 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:44 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:44 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:44 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:45 WARN  no build target for: D:\New folder\code.scala
+2026.05.15 22:36:45 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:47 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:36:47 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+2026.05.15 22:37:03 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
+May 15, 2026 10:37:22 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.05.15 22:38:05 INFO  no build target found for D:\New folder\code.scala. Using presentation compiler with project's scala-library version: 3.3.7
